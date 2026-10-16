@@ -7,14 +7,14 @@
 ## 📖 Wiki Navigation
 
 ### 🎯 Core Features & User Guides
-- [[Scoring Engine & 0ms Rollback]] — Complete guide to matchday scoring, extras, dismissals, and instant error recovery.
-- [[Tournament Management & Net Run Rate]] — Managing round-robin pools, knockout brackets, and automated ICC NRR calculations.
-- [[OBS & Live Broadcast Streaming]] — Setting up free lower-third scoreboard overlays in OBS Studio and vMix.
+- [[Scoring-Engine-and-Rollback|Scoring Engine & 0ms Rollback]] — Complete guide to matchday scoring, extras, dismissals, and instant error recovery.
+- [[Tournament-Management-and-NRR|Tournament Management & Net Run Rate]] — Managing round-robin pools, knockout brackets, and automated ICC NRR calculations.
+- [[OBS-and-Live-Streaming|OBS & Live Broadcast Streaming]] — Setting up free lower-third scoreboard overlays in OBS Studio and vMix.
 
 ### 🏗️ Technical Architecture & Operations
-- [[Offline Resilience & Realtime Architecture]] — Local state caching for rural grounds, WebSocket broadcasts, and Supabase integration.
-- [[API & Database Reference]] — REST endpoints, PostgreSQL DDL schema with RLS, and data invariants.
-- [[Developer Guide & Universal Pipeline]] — Running the local dev environment, executing Playwright tests, and distribution verification.
+- [[Offline-Resilience-and-Architecture|Offline Resilience & Realtime Architecture]] — Local state caching for rural grounds, WebSocket broadcasts, and Supabase integration.
+- [[API-and-Database-Reference|API & Database Reference]] — REST endpoints, PostgreSQL DDL schema with RLS, and data invariants.
+- [[Contributing-and-Development|Developer Guide & Universal Pipeline]] — Running the local dev environment, executing Playwright tests, and distribution verification.
 
 ---
 
